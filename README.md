@@ -9,6 +9,8 @@
 - 拡張子の大文字・小文字は区別しません(`.webp` / `.WEBP`)
 - アニメーション WebP は先頭フレームのみを変換します
 
+![GUI 版の画面](image/screenshot.png)
+
 ## ファイル構成
 
 | ファイル | 内容 |
@@ -17,6 +19,7 @@
 | `webp2png_gui.py` | GUI 版(tkinter) |
 | `webp2png_gui.spec` | exe 化用の PyInstaller 設定(容量最小化) |
 | `build_exe.ps1` | exe ビルド用スクリプト |
+| `image/screenshot.png` | README 用のスクリーンショット |
 
 ## 使い方
 
