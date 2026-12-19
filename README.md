@@ -19,6 +19,8 @@
 | `webp2png_gui.py` | GUI 版(tkinter) |
 | `webp2png_gui.spec` | exe 化用の PyInstaller 設定(容量最小化) |
 | `build_exe.ps1` | exe ビルド用スクリプト |
+| `make_icon.py` | アイコン生成用スクリプト |
+| `image/icon.ico` | アプリのアイコン(`icon.png` は同じ絵柄の PNG 版) |
 | `image/screenshot.png` | README 用のスクリーンショット |
 
 ## 使い方
