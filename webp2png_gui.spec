@@ -41,6 +41,7 @@ std_excludes = [
 
 a = Analysis(
     ["webp2png_gui.py"],
+    datas=[("image/icon.ico", "image")],  # ウィンドウのアイコン用
     excludes=pil_excludes + std_excludes,
     optimize=2,  # docstring / assert を除去
 )
@@ -54,6 +55,7 @@ exe = EXE(
     a.datas,
     [],
     name="webp2png",
+    icon="image/icon.ico",  # exe ファイルのアイコン
     debug=False,
     strip=False,
     upx=True,               # UPX があれば使う(無ければ無視される)
