@@ -9,12 +9,17 @@
 """
 
 import queue
+import sys
 import threading
 import tkinter as tk
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
 
 from webp2png import convert_file
+
+# exe 化した場合は、同梱ファイルの展開先 (sys._MEIPASS) から読み込む
+BASE_DIR = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
+ICON_PATH = BASE_DIR / "image" / "icon.ico"
 
 
 def find_webp(input_dir: Path, recursive: bool) -> list[Path]:
@@ -29,6 +34,10 @@ class App(tk.Tk):
         self.title("WebP → PNG 変換")
         self.geometry("640x440")
         self.minsize(480, 320)
+        try:
+            self.iconbitmap(default=str(ICON_PATH))
+        except tk.TclError:
+            pass  # アイコンが読めなくても変換機能には影響しない
 
         self.input_var = tk.StringVar()
         self.output_var = tk.StringVar()
